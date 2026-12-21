@@ -19,35 +19,19 @@
 
 ### Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,go,php,ts&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,go,php,ts&theme=light" />
-  <img src="https://skillicons.dev/icons?i=java,go,php,ts&theme=dark" alt="Languages" />
-</picture>
+<img src="https://skillicons.dev/icons?i=java,go,php,ts&theme=dark" alt="Languages" />
 
 ### Frameworks & Runtimes
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,laravel,nodejs&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,laravel,nodejs&theme=light" />
-  <img src="https://skillicons.dev/icons?i=spring,laravel,nodejs&theme=dark" alt="Frameworks and Runtimes" />
-</picture>
+<img src="https://skillicons.dev/icons?i=spring,laravel,nodejs&theme=dark" alt="Frameworks and Runtimes" />
 
 ### Databases & Messaging
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,rabbitmq&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,rabbitmq&theme=light" />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,rabbitmq&theme=dark" alt="Databases and Messaging" />
-</picture>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,rabbitmq&theme=dark" alt="Databases and Messaging" />
 
 ### Tools & Environment
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,git,idea,vscode,neovim,postman&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,linux,git,idea,vscode,neovim,postman&theme=light" />
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,idea,vscode,neovim,postman&theme=dark" alt="Tools and Environment" />
-</picture>
+<img src="https://skillicons.dev/icons?i=docker,linux,git,idea,vscode,neovim,postman&theme=dark" alt="Tools and Environment" />
 
 ---
 
