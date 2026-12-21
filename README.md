@@ -73,23 +73,23 @@ Sunday                   100 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    21 hrs 48 mins      ██████████░░░░░░░░░░░░░░░   40.70 % 
-Java                     17 hrs 56 mins      ████████░░░░░░░░░░░░░░░░░   33.48 % 
-Markdown                 3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
-Kotlin                   3 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-TypeScript               2 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+Other                    20 hrs 49 mins      ██████████░░░░░░░░░░░░░░░   39.08 % 
+Java                     12 hrs 59 mins      ██████░░░░░░░░░░░░░░░░░░░   24.38 % 
+Markdown                 5 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
+TypeScript               4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+SQL                      1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
 
 🔥 Editors: 
-VS Code                  19 hrs 15 mins      █████████░░░░░░░░░░░░░░░░   35.94 % 
-IntelliJ IDEA            14 hrs 42 mins      ███████░░░░░░░░░░░░░░░░░░   27.45 % 
-Antigravity CLI          10 hrs 12 mins      █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Codex Vscode             4 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
-GoLand                   3 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
+VS Code                  16 hrs 14 mins      ████████░░░░░░░░░░░░░░░░░   30.46 % 
+IntelliJ IDEA            15 hrs 8 mins       ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+Antigravity CLI          7 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+GoLand                   6 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+Codex Vscode             3 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
 
 💻 Operating System: 
-Linux                    53 hrs 36 mins      █████████████████████████   100.00 % 
+Linux                    53 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 21/12/2026 14:17:16 UTC
+ Last Updated on 21/12/2026 23:23:52 UTC
 <!--END_SECTION:waka-->
