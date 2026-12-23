@@ -54,7 +54,7 @@
 ### Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-8%2C526%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-8%2C537%20hrs%2049%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Thursday** 
 
@@ -73,23 +73,23 @@ Sunday                   100 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    20 hrs 49 mins      ██████████░░░░░░░░░░░░░░░   39.08 % 
-Java                     12 hrs 59 mins      ██████░░░░░░░░░░░░░░░░░░░   24.38 % 
-Markdown                 5 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
-TypeScript               4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
-SQL                      1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+Java                     20 hrs 18 mins      █████████░░░░░░░░░░░░░░░░   37.90 % 
+Other                    14 hrs 33 mins      ███████░░░░░░░░░░░░░░░░░░   27.16 % 
+Markdown                 5 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+TypeScript               4 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+CSS                      1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 14 mins      ████████░░░░░░░░░░░░░░░░░   30.46 % 
-IntelliJ IDEA            15 hrs 8 mins       ███████░░░░░░░░░░░░░░░░░░   28.40 % 
-Antigravity CLI          7 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-GoLand                   6 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
-Codex Vscode             3 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+VS Code                  18 hrs 6 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
+IntelliJ IDEA            12 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   22.83 % 
+Antigravity CLI          9 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
+GoLand                   6 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Codex Vscode             3 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
 
 💻 Operating System: 
-Linux                    53 hrs 17 mins      █████████████████████████   100.00 % 
+Linux                    53 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 22/12/2026 21:46:26 UTC
+ Last Updated on 23/12/2026 21:45:07 UTC
 <!--END_SECTION:waka-->
