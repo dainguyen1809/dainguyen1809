@@ -54,18 +54,18 @@
 ### Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-8%2C588%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-8%2C592%20hrs%2052%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Tuesday                  151 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
-Wednesday                139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Thursday                 165 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
-Friday                   161 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
-Saturday                 135 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
-Sunday                   105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
+Monday                   139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+Tuesday                  151 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+Wednesday                141 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
+Thursday                 166 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
+Friday                   161 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+Saturday                 135 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
+Sunday                   105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
 ```
 
 
@@ -73,23 +73,23 @@ Sunday                   105 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     49 hrs 52 mins      ████████████████░░░░░░░░░   65.10 % 
-Other                    14 hrs 52 mins      █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-TypeScript               3 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
-Markdown                 2 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
-Bash                     1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Java                     43 hrs 41 mins      █████████████░░░░░░░░░░░░   53.60 % 
+Other                    24 hrs 55 mins      ████████░░░░░░░░░░░░░░░░░   30.58 % 
+TypeScript               4 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+Markdown                 2 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
+Bash                     1 hr 49 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
 
 🔥 Editors: 
-VS Code                  35 hrs 7 mins       ███████████░░░░░░░░░░░░░░   45.84 % 
-Antigravity CLI          12 hrs 39 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
-IntelliJ IDEA            11 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
-Codex Vscode             9 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
-WebStorm                 3 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+VS Code                  40 hrs 56 mins      █████████████░░░░░░░░░░░░   50.22 % 
+Antigravity CLI          12 hrs 20 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+Codex Vscode             11 hrs              ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+IntelliJ IDEA            8 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+WebStorm                 3 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 
 💻 Operating System: 
-Linux                    76 hrs 37 mins      █████████████████████████   100.00 % 
+Linux                    81 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 29/12/2026 22:33:36 UTC
+ Last Updated on 30/12/2026 22:36:48 UTC
 <!--END_SECTION:waka-->
